@@ -1,0 +1,483 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex,nofollow">
+<meta name="theme-color" content="#0C0C0D">
+<title>Oferta — Harmonia Resort × heksagraf</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Hanken+Grotesk:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --bg:#0C0C0D;--panel:#141416;--panel-2:#1A1A1D;--line:#2A2A2C;
+    --fg:#F2F1EC;--muted:#98989C;--faint:#4E4E52;
+    --display:"Playfair Display",Georgia,"Times New Roman",serif;
+    --sans:"Hanken Grotesk",system-ui,-apple-system,sans-serif;
+    --max:780px;
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{margin:0;background:var(--bg);color:var(--fg);font-family:var(--sans);font-size:17px;line-height:1.6;-webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility}
+  .wrap{max-width:var(--max);margin:0 auto;padding:0 24px}
+  h1,h2,h3{font-family:var(--display);font-weight:400;line-height:1.1;letter-spacing:.4px;margin:0}
+  em{font-style:italic}
+  a{color:var(--fg)}
+  .eyebrow{font-size:12px;letter-spacing:.18em;text-transform:uppercase;color:var(--muted);font-weight:500}
+  .star{color:var(--fg)}
+
+  /* HERO */
+  header.hero{padding:88px 0 60px;border-bottom:1px solid var(--line)}
+  .logotype{display:flex;align-items:center;gap:10px;margin-bottom:40px;font-size:13px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted)}
+  .logotype b{color:var(--fg);font-weight:600}
+  .logotype .x{color:var(--faint)}
+  h1{font-size:clamp(46px,9vw,80px);margin:16px 0 0}
+  .lede{font-size:clamp(18px,2.4vw,22px);color:var(--muted);max-width:600px;margin:26px 0 42px;line-height:1.5;font-family:var(--sans)}
+  .meta{display:grid;grid-template-columns:repeat(4,1fr);border:1px solid var(--line)}
+  .meta div{padding:16px 18px;border-right:1px solid var(--line)}
+  .meta div:last-child{border-right:0}
+  .meta .k{font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:var(--faint);margin-bottom:6px}
+  .meta .v{font-weight:500;font-size:15px}
+  .ph{color:var(--muted);border-bottom:1px dotted var(--faint)}
+
+  /* SECTIONS */
+  section{padding:64px 0;border-bottom:1px solid var(--line)}
+  .sec-head{display:flex;align-items:baseline;gap:16px;margin-bottom:32px}
+  .sec-num{font-family:var(--display);font-size:16px;color:var(--muted);min-width:46px}
+  .sec-num .star{margin-right:6px}
+  h2{font-size:clamp(28px,5vw,40px)}
+  p{margin:0 0 18px}p:last-child{margin-bottom:0}
+  .muted{color:var(--muted)}
+
+  .benefits{display:grid;grid-template-columns:repeat(2,1fr);gap:1px;background:var(--line);border:1px solid var(--line);margin-top:30px}
+  .benefit{background:var(--bg);padding:22px}
+  .benefit span{display:block;font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);margin-bottom:8px}
+  .benefit p{margin:0;font-size:15.5px;font-weight:500}
+
+  /* MODULES */
+  .mod{border:1px solid var(--line);border-top:0;padding:26px 28px}
+  .mod:first-of-type{border-top:1px solid var(--line)}
+  .mod-top{display:flex;justify-content:space-between;align-items:baseline;gap:20px;margin-bottom:10px}
+  .mod-top h3{font-size:24px}
+  .mod-price{font-family:var(--sans);font-weight:600;font-size:14px;letter-spacing:.04em;white-space:nowrap}
+  .mod p{margin:0;color:var(--muted);font-size:15.5px}
+  .scope-note{margin-top:18px;font-size:14px;color:var(--muted);border-left:1px solid var(--line);padding-left:16px}
+  .scope-note b{color:var(--fg);font-weight:600}
+
+  /* SITEMAP */
+  .sitemap{border:1px solid var(--line);padding:28px 28px 24px;margin-top:8px}
+  .sm-root{background:var(--fg);color:var(--bg);padding:14px 18px;font-weight:600;font-size:15px}
+  .sm-root span{color:#55534d;font-weight:400;font-size:13.5px}
+  .sm-list{list-style:none;margin:0;padding:0 0 0 22px;border-left:1px solid var(--line);margin-left:14px}
+  .sm-list>li{position:relative;margin-top:12px;padding-left:22px}
+  .sm-list>li::before{content:"";position:absolute;left:-22px;top:20px;width:20px;border-top:1px solid var(--line)}
+  .sm-node{background:var(--panel);border:1px solid var(--line);padding:12px 16px;font-weight:500;font-size:15px}
+  .sm-node span{color:var(--muted);font-weight:400;font-size:13.5px}
+  .sm-sub{list-style:none;margin:10px 0 0;padding:0 0 0 22px;border-left:1px solid var(--line);margin-left:6px}
+  .sm-sub>li{position:relative;padding-left:20px}
+  .sm-sub>li::before{content:"";position:absolute;left:-22px;top:20px;width:20px;border-top:1px solid var(--line)}
+  .sm-node.sub{background:var(--panel-2);border-style:dashed}
+  .sm-foot{margin-top:22px;padding-top:18px;border-top:1px solid var(--line);font-size:13.5px;color:var(--faint)}
+  .sm-foot b{color:var(--muted);font-weight:600}
+
+  /* TIMELINE */
+  .steps{border:1px solid var(--line);margin-top:8px}
+  .step{display:flex;gap:22px;align-items:flex-start;padding:20px 24px;border-top:1px solid var(--line)}
+  .step:first-child{border-top:0}
+  .step .wk{font-family:var(--display);color:var(--fg);min-width:150px;font-size:16px;font-style:italic}
+  .step .d{font-size:15.5px;color:var(--muted)}
+  .step .d b{font-weight:600;color:var(--fg)}
+
+  /* PRICE */
+  .price{width:100%;border-collapse:collapse;border:1px solid var(--line)}
+  .price td{padding:18px 20px;border-top:1px solid var(--line);font-size:15.5px;vertical-align:top}
+  .price tr:first-child td{border-top:0}
+  .price .m{font-weight:600}
+  .price .sub{color:var(--muted);font-size:13px;margin-top:4px;font-weight:400}
+  .price .amt{text-align:right;white-space:nowrap;font-weight:600;font-variant-numeric:tabular-nums}
+  .price .total td{background:var(--fg);color:var(--bg);font-size:16px;font-weight:600;border-top:0;text-transform:uppercase;letter-spacing:.08em}
+  .price .total .amt{font-size:20px;font-family:var(--display);letter-spacing:0;text-transform:none}
+  .opts{margin-top:1px;border:1px solid var(--line);border-top:0}
+  .opts .row{display:flex;justify-content:space-between;gap:16px;padding:15px 20px;border-top:1px solid var(--line);font-size:15px;color:var(--muted)}
+  .opts .row:first-child{border-top:0}
+  .opts .amt{font-weight:600;color:var(--fg);white-space:nowrap}
+  .note{font-size:13px;color:var(--faint);margin-top:18px;line-height:1.6}
+
+  /* TERMS */
+  .pay{display:grid;grid-template-columns:repeat(3,1fr);border:1px solid var(--line);margin-bottom:24px}
+  .pay .p{padding:22px 16px;text-align:center;border-right:1px solid var(--line)}
+  .pay .p:last-child{border-right:0}
+  .pay .p b{display:block;font-family:var(--display);font-size:30px;color:var(--fg)}
+  .pay .p span{font-size:12px;letter-spacing:.1em;text-transform:uppercase;color:var(--muted);margin-top:6px;display:block}
+  .terms{display:grid;grid-template-columns:1fr 1fr;gap:1px;background:var(--line);border:1px solid var(--line)}
+  .terms .box{background:var(--bg);padding:24px}
+  .terms h3{font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);font-family:var(--sans);font-weight:600;margin-bottom:14px}
+  .terms ul{margin:0;padding:0;list-style:none;color:var(--muted);font-size:14.5px}
+  .terms li{margin-bottom:10px;padding-left:18px;position:relative}
+  .terms li::before{content:"✱";position:absolute;left:0;color:var(--faint);font-size:12px;top:2px}
+  .guarantee{border:1px solid var(--line);padding:16px 20px;margin-top:24px;font-size:15px;color:var(--muted)}
+  .guarantee b{font-weight:600;color:var(--fg)}
+  .guarantee .star{margin-right:8px}
+
+  /* FORM */
+  .field{margin-top:22px}
+  .field label{display:block;font-size:12px;letter-spacing:.1em;text-transform:uppercase;color:var(--muted);margin-bottom:10px}
+  .field input[type=text],.field input[type=email],.field textarea{width:100%;background:rgba(255,255,255,.016);border:1px solid var(--line);color:var(--fg);font-family:var(--sans);font-size:16px;padding:14px 16px;resize:vertical}
+  .field input::placeholder,.field textarea::placeholder{color:var(--faint)}
+  .field input:focus,.field textarea:focus{outline:none;border-color:var(--muted)}
+  .qa{border-top:1px solid var(--line);padding:20px 0}
+  .qa:first-of-type{border-top:0;padding-top:4px}
+  .qa .q{font-weight:500;font-size:15.5px;margin-bottom:12px}
+  .qa .q span{color:var(--muted);font-weight:400;font-size:14px}
+  .qa input{width:100%;background:rgba(255,255,255,.016);border:1px solid var(--line);color:var(--fg);font-family:var(--sans);font-size:15px;padding:12px 15px}
+  .qa input::placeholder{color:var(--faint)}
+  .qa input:focus{outline:none;border-color:var(--muted)}
+  .two{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+  .checks{margin-top:24px;border:1px solid var(--line)}
+  .chk{display:flex;gap:14px;align-items:flex-start;padding:16px 18px;border-top:1px solid var(--line);cursor:pointer}
+  .chk:first-child{border-top:0}
+  .chk input{margin-top:2px;width:18px;height:18px;accent-color:var(--fg);flex:none}
+  .chk .t{font-size:15px;color:var(--muted)}
+  .chk .t b{font-weight:600;color:var(--fg)}
+  .actions{display:flex;gap:22px;align-items:center;margin-top:30px;flex-wrap:wrap}
+  .btn{font-family:var(--sans);font-size:13px;font-weight:600;letter-spacing:.12em;text-transform:uppercase;border-radius:5px;padding:17px 26px;cursor:pointer;border:1px solid transparent}
+  .btn-primary{background:var(--fg);color:var(--bg)}
+  .btn-primary:hover{background:#fff}
+  .btn-text{background:none;border:0;color:var(--muted);font-size:14px;cursor:pointer;text-decoration:underline;text-underline-offset:3px}
+  .btn-text:hover{color:var(--fg)}
+  .saved{font-size:13px;color:var(--faint);margin-top:16px;min-height:18px}
+  .sent-ok{display:none;border:1px solid var(--line);padding:36px 28px;text-align:center;margin-top:8px}
+  .sent-ok .ico{width:54px;height:54px;border-radius:999px;background:var(--fg);color:var(--bg);display:flex;align-items:center;justify-content:center;font-size:26px;margin:0 auto 18px}
+  .sent-ok h3{font-size:26px;margin-bottom:8px}
+  .sent-ok p{color:var(--muted);font-size:15px;margin:0}
+
+  footer{padding:48px 0 72px}
+  footer .b{font-family:var(--display);font-size:22px}
+  footer .c{font-size:13px;color:var(--muted);margin-top:8px;letter-spacing:.02em}
+
+  /* GATE */
+  body.locked .hero,body.locked main,body.locked footer{display:none}
+  #gate{position:fixed;inset:0;background:var(--bg);z-index:999;display:none;align-items:center;justify-content:center;padding:24px}
+  body.locked #gate{display:flex}
+  .gate-card{border:1px solid var(--line);padding:44px 40px;max-width:400px;width:100%;text-align:center}
+  .gate-card .logotype{justify-content:center;margin-bottom:28px}
+  .gate-card h2{font-size:30px;margin-bottom:10px}
+  .gate-card p{color:var(--muted);font-size:14.5px;margin-bottom:26px}
+  .gate-card input{width:100%;background:rgba(255,255,255,.016);border:1px solid var(--line);color:var(--fg);font-family:var(--sans);font-size:16px;padding:14px 16px;text-align:center;letter-spacing:.06em}
+  .gate-card input::placeholder{color:var(--faint)}
+  .gate-card input:focus{outline:none;border-color:var(--muted)}
+  .gate-card button{width:100%;margin-top:14px;background:var(--fg);color:var(--bg);border:0;border-radius:5px;font-family:var(--sans);font-size:13px;font-weight:600;letter-spacing:.12em;text-transform:uppercase;padding:16px;cursor:pointer}
+  .gate-err{color:#C96A5A;font-size:13px;margin-top:14px;min-height:18px}
+
+  @media(max-width:620px){
+    .benefits,.terms,.two{grid-template-columns:1fr}
+    .meta{grid-template-columns:1fr 1fr}
+    .meta div:nth-child(2n){border-right:0}
+    .meta div:nth-child(-n+2){border-bottom:1px solid var(--line)}
+    .mod-top{flex-direction:column;gap:4px}
+    .pay{grid-template-columns:1fr}
+    .pay .p{border-right:0;border-bottom:1px solid var(--line)}
+    .pay .p:last-child{border-bottom:0}
+    .step{flex-direction:column;gap:6px}
+    .step .wk{min-width:0}
+  }
+</style>
+</head>
+<body class="locked">
+
+<div id="gate">
+  <div class="gate-card">
+    <div class="logotype"><b>heksagraf</b><span class="x">✱</span><span>Harmonia Resort</span></div>
+    <h2>Oferta chroniona</h2>
+    <p>Wpisz hasło, które otrzymałeś, aby zobaczyć ofertę.</p>
+    <input type="password" id="gate-input" placeholder="Hasło" autocomplete="off" autofocus>
+    <button id="gate-btn">Pokaż ofertę</button>
+    <div class="gate-err" id="gate-err"></div>
+  </div>
+</div>
+
+<header class="hero">
+  <div class="wrap">
+    <div class="logotype"><b>heksagraf</b><span class="x">✱</span><span>Harmonia Resort</span></div>
+    <p class="eyebrow">Oferta współpracy</p>
+    <h1>Jedna marka.<br><em>Jeden</em> kierunek.</h1>
+    <p class="lede">Rebranding i nowa strona ośrodka wypoczynkowego w Jarosławcu — spójna marka Harmonia Resort, własny system rezerwacji i przejrzysty serwis.</p>
+    <div class="meta">
+      <div><div class="k">Dla</div><div class="v"><span class="ph">Janvest Sp. z o.o.</span></div></div>
+      <div><div class="k">Od</div><div class="v">heksagraf</div></div>
+      <div><div class="k">Data</div><div class="v">28.11.2026</div></div>
+      <div><div class="k">Ważna do</div><div class="v">28.12.2026</div></div>
+    </div>
+  </div>
+</header>
+
+<main>
+
+<section>
+  <div class="wrap">
+    <div class="sec-head"><div class="sec-num"><span class="star">✱</span>01</div><h2>Kontekst i cel</h2></div>
+    <p>Holiday Home w Jarosławcu to dziś rozbudowany ośrodek działający na zewnętrznej platformie hotelowej, w którym segment domków funkcjonuje pod osobną marką. Obraz jest rozproszony: dwa światy, dwie narracje, mało kontroli nad stroną i treścią.</p>
+    <p>Celem jest uporządkowanie tego w jedną, spójną markę — <em>Harmonia Resort</em> — oraz nowy, uproszczony serwis skupiony na wynajmie domków i apartamentów, z rezerwacją opartą o własny system (Hotres). Zamiast dwóch rozproszonych marek: jeden nowoczesny, czytelny ośrodek.</p>
+    <div class="benefits">
+      <div class="benefit"><span>Spójność</span><p>Jedna marka zamiast dwóch osobnych światów</p></div>
+      <div class="benefit"><span>Niezależność</span><p>Własny system rezerwacji, bez prowizji platformy</p></div>
+      <div class="benefit"><span>Prostota</span><p>Lżejsza, szybsza strona skrojona pod wynajem</p></div>
+      <div class="benefit"><span>Kontrola</span><p>Pełne władanie treścią i rozwojem serwisu</p></div>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <div class="sec-head"><div class="sec-num"><span class="star">✱</span>02</div><h2>Zakres prac</h2></div>
+    <div class="mod">
+      <div class="mod-top"><h3>Identyfikacja wizualna</h3><div class="mod-price">7 000 zł</div></div>
+      <p>Logo i sygnet marki Harmonia Resort, system kolorystyczny, dobór typografii, podstawowe zasady stosowania (mini brandbook). Fundament spójnej komunikacji online i offline.</p>
+    </div>
+    <div class="mod">
+      <div class="mod-top"><h3>UX — architektura i makiety</h3><div class="mod-price">6 000 zł</div></div>
+      <p>Architektura informacji, mapa strony, makiety (wireframes) wszystkich szablonów oraz zaprojektowanie ścieżki rezerwacji. Decyzje o strukturze, zanim wejdziemy w warstwę wizualną.</p>
+    </div>
+    <div class="mod">
+      <div class="mod-top"><h3>UI — projekt graficzny</h3><div class="mod-price">12 000 zł</div></div>
+      <p>Dedykowany projekt wszystkich szablonów w wersji desktop i mobile, oparty o identyfikację, wraz z art direction materiałów. Spójny system komponentów w Figmie, gotowy do wdrożenia.</p>
+    </div>
+    <div class="mod">
+      <div class="mod-top"><h3>Wdrożenie — WordPress / Elementor</h3><div class="mod-price">9 000 zł</div></div>
+      <p>Budowa strony na WordPress z Elementorem, pełna responsywność, wpięcie treści i zdjęć, optymalizacja wydajności oraz przygotowanie do samodzielnej edycji.</p>
+    </div>
+    <div class="mod">
+      <div class="mod-top"><h3>Integracja Hotres</h3><div class="mod-price">3 500 zł</div></div>
+      <p>Osadzenie i konfiguracja widżetu rezerwacji Hotres dla domków i apartamentów oraz ścieżki rezerwacyjnej na stronie. Konfiguracja obiektów, stawek i dostępności po stronie Zamawiającego / Hotres.</p>
+    </div>
+    <div class="mod">
+      <div class="mod-top"><h3>Uruchomienie i techniczne</h3><div class="mod-price">2 500 zł</div></div>
+      <p>Konfiguracja domeny i hostingu, zgodność RODO / cookies, podstawowe SEO, analityka oraz publikacja serwisu.</p>
+    </div>
+    <div class="scope-note">Zakres obejmuje <b>do 8 unikalnych szablonów</b> (wg mapy strony poniżej) oraz <b>2 rundy poprawek na każdym etapie</b>. Dodatkowe szablony i kolejne rundy — rozliczane wg stawki godzinowej.</div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <div class="sec-head"><div class="sec-num"><span class="star">✱</span>03</div><h2>Mapa strony</h2></div>
+    <p class="muted">Struktura nowego serwisu — zakres prac projektowych i wdrożeniowych w jednym widoku.</p>
+    <div class="sitemap">
+      <div class="sm-root">✱ Strona główna <span>— hero, wyszukiwarka terminów, sekcje-zajawki, CTA</span></div>
+      <ul class="sm-list">
+        <li>
+          <div class="sm-node">Domki i apartamenty <span>— przegląd obiektów, filtry</span></div>
+          <ul class="sm-sub">
+            <li><div class="sm-node sub">Karta obiektu <span>— galeria, udogodnienia, cennik, rezerwacja (szablon powtarzalny)</span></div></li>
+          </ul>
+        </li>
+        <li><div class="sm-node">O ośrodku <span>— historia, atuty, lokalizacja</span></div></li>
+        <li><div class="sm-node">Atrakcje i okolica <span>— co warto zobaczyć w pobliżu</span></div></li>
+        <li><div class="sm-node">Galeria <span>— zdjęcia ośrodka i okolicy</span></div></li>
+        <li><div class="sm-node">Rezerwacja <span>— proces oparty o Hotres</span></div></li>
+        <li><div class="sm-node">Kontakt <span>— dane, mapa, formularz</span></div></li>
+      </ul>
+      <div class="sm-foot"><b>8 unikalnych szablonów</b> · strony systemowe (404, polityka prywatności, cookies) w cenie</div>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <div class="sec-head"><div class="sec-num"><span class="star">✱</span>04</div><h2>Harmonogram</h2></div>
+    <p class="muted">Łącznie ok. <b style="color:var(--fg)">10–14 tygodni</b>, realizacja etapami, obok bieżących zobowiązań. Tempo zależy od terminowego dostarczania treści i zdjęć oraz akceptacji na kolejnych etapach.</p>
+    <div class="steps">
+      <div class="step"><div class="wk">Etap 1 · 2–3 tyg.</div><div class="d"><b>Marka + architektura</b> — identyfikacja, mapa strony, makiety i ścieżka rezerwacji.</div></div>
+      <div class="step"><div class="wk">Etap 2 · 3–4 tyg.</div><div class="d"><b>UI design</b> — projekt graficzny wszystkich szablonów, desktop i mobile.</div></div>
+      <div class="step"><div class="wk">Etap 3 · 3–4 tyg.</div><div class="d"><b>Wdrożenie</b> — budowa na WordPress / Elementor, wpięcie treści.</div></div>
+      <div class="step"><div class="wk">Etap 4 · 1–2 tyg.</div><div class="d"><b>Hotres + launch</b> — integracja rezerwacji, testy, publikacja.</div></div>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <div class="sec-head"><div class="sec-num"><span class="star">✱</span>05</div><h2>Wycena</h2></div>
+    <table class="price">
+      <tr><td class="m">Identyfikacja wizualna<div class="sub">logo, sygnet, kolory, typografia, mini brandbook</div></td><td class="amt">7 000 zł</td></tr>
+      <tr><td class="m">UX — architektura i makiety<div class="sub">mapa strony, wireframe'y, flow rezerwacji</div></td><td class="amt">6 000 zł</td></tr>
+      <tr><td class="m">UI — projekt graficzny<div class="sub">8 szablonów, desktop + mobile, art direction, komponenty</div></td><td class="amt">12 000 zł</td></tr>
+      <tr><td class="m">Wdrożenie WordPress / Elementor<div class="sub">build, responsywność, wpięcie treści</div></td><td class="amt">9 000 zł</td></tr>
+      <tr><td class="m">Integracja Hotres<div class="sub">rezerwacja domków i apartamentów</div></td><td class="amt">3 500 zł</td></tr>
+      <tr><td class="m">Uruchomienie i techniczne<div class="sub">domena, hosting, RODO, SEO, analityka</div></td><td class="amt">2 500 zł</td></tr>
+      <tr class="total"><td>Razem</td><td class="amt">40 000 zł</td></tr>
+    </table>
+    <div class="opts">
+      <div class="row"><div>Wersja angielska (EN) — WPML + tłumaczenie szablonów</div><div class="amt">+3 500 zł</div></div>
+      <div class="row"><div>Sekcja: Wydarzenia i sale konferencyjne (uroczystości, konferencje)</div><div class="amt">wycena osobna</div></div>
+      <div class="row"><div>Sekcje: SPA / rehabilitacja / senior / gastronomia</div><div class="amt">wycena osobna</div></div>
+      <div class="row"><div>Sesja zdjęciowa / dron — realizuje zewnętrzny wykonawca (pomożemy wybrać)</div><div class="amt">wg wykonawcy</div></div>
+      <div class="row"><div>Opieka i utrzymanie — hosting, aktualizacje, kopie zapasowe, drobne zmiany</div><div class="amt">od 300 zł / mc</div></div>
+    </div>
+    <p class="note">Ceny netto; do kwot należy doliczyć podatek VAT 23%, jeśli dotyczy. Wycena zakłada dostarczenie treści i zdjęć przez Zamawiającego — jakość serwisu zależy od jakości materiałów, dlatego przy słabszej bazie zdjęć rekomendujemy profesjonalną sesję — chętnie polecimy sprawdzonego fotografa.</p>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <div class="sec-head"><div class="sec-num"><span class="star">✱</span>06</div><h2>Warunki</h2></div>
+    <div class="pay">
+      <div class="p"><b>40%</b><span>zaliczka na start</span></div>
+      <div class="p"><b>30%</b><span>po akceptacji UI</span></div>
+      <div class="p"><b>30%</b><span>po uruchomieniu</span></div>
+    </div>
+    <div class="terms">
+      <div class="box">
+        <h3>Po stronie Zamawiającego</h3>
+        <ul>
+          <li>Treści (teksty) oraz zdjęcia i materiały foto / wideo</li>
+          <li>Dostępy: domena, hosting, konto Hotres</li>
+          <li>Konfiguracja obiektów i stawek w Hotresie</li>
+          <li>Akceptacje na etapach w ustalonych terminach</li>
+        </ul>
+      </div>
+      <div class="box">
+        <h3>Poza zakresem</h3>
+        <ul>
+          <li>Produkcja zdjęć i wideo — zewnętrzny wykonawca (pomożemy wybrać)</li>
+          <li>Copywriting i tłumaczenia treści</li>
+          <li>Szablony ponad ustalone 8 / dodatkowe rundy poprawek</li>
+          <li>Opieka i utrzymanie po wdrożeniu (dostępne osobno)</li>
+        </ul>
+      </div>
+    </div>
+    <div class="guarantee"><span class="star">✱</span><b>30 dni gwarancji</b> na nieodpłatne poprawki błędów po uruchomieniu serwisu.</div>
+    <p class="note">Domena i hosting pozostają po stronie Zamawiającego — pomożemy je dobrać i skonfigurować; dalsze utrzymanie (aktualizacje, kopie zapasowe, drobne zmiany) dostępne w ramach opieki abonamentowej. Ostatnia transza płatna po uruchomieniu serwisu i przekazaniu dostępów. Oferta ważna 30 dni od daty wystawienia.</p>
+  </div>
+</section>
+
+<section id="pytania">
+  <div class="wrap">
+    <div class="sec-head"><div class="sec-num"><span class="star">✱</span>07</div><h2>Pytania do ustalenia</h2></div>
+    <p class="muted">Kilka rzeczy, które warto doprecyzować na starcie. Możesz odpowiedzieć od razu tutaj — zapisze się i trafi razem z Twoją odpowiedzią.</p>
+    <div class="qa"><div class="q">1. Domena i hosting <span>— czy posiadacie już harmoniaresort.pl / .com oraz hosting, czy mamy pomóc dobrać i zarejestrować?</span></div><input type="text" id="q1" placeholder="Twoja odpowiedź..."></div>
+    <div class="qa"><div class="q">2. Hotres <span>— czy konto jest już aktywne? Ile obiektów (domków / apartamentów) wchodzi do rezerwacji?</span></div><input type="text" id="q2" placeholder="Twoja odpowiedź..."></div>
+    <div class="qa"><div class="q">3. Treści i zdjęcia <span>— jakimi materiałami dysponujecie (teksty, zdjęcia, wideo / dron)?</span></div><input type="text" id="q3" placeholder="Twoja odpowiedź..."></div>
+    <div class="qa"><div class="q">4. Zakres startowy <span>— tylko domki i apartamenty, czy od razu wydarzenia / konferencje / SPA?</span></div><input type="text" id="q4" placeholder="Twoja odpowiedź..."></div>
+    <div class="qa"><div class="q">5. Języki <span>— wersja polska, czy również angielska / niemiecka?</span></div><input type="text" id="q5" placeholder="Twoja odpowiedź..."></div>
+    <div class="qa"><div class="q">6. Termin <span>— docelowy termin uruchomienia (np. przed sezonem letnim)?</span></div><input type="text" id="q6" placeholder="Twoja odpowiedź..."></div>
+  </div>
+</section>
+
+<section id="odpowiedz">
+  <div class="wrap">
+    <div class="sec-head"><div class="sec-num"><span class="star">✱</span>08</div><h2>Twoja odpowiedź</h2></div>
+    <p class="muted">Pytania, uwagi albo akceptacja. Odpowiedzi zapisują się w Twojej przeglądarce, więc możesz wrócić do nich później.</p>
+    <div class="field two">
+      <div><label for="imie">Imię i nazwisko / firma</label><input type="text" id="imie" placeholder="Jan Kowalski"></div>
+      <div><label for="email">E-mail do kontaktu</label><input type="email" id="email" placeholder="jan@firma.pl"></div>
+    </div>
+    <div class="field">
+      <label for="wiadomosc">Dodatkowe informacje, pytania lub uwagi</label>
+      <textarea id="wiadomosc" rows="5" placeholder="Np. pytania o zakres, terminy, sugestie..."></textarea>
+    </div>
+    <div class="checks">
+      <label class="chk"><input type="checkbox" id="c_akcept"><span class="t"><b>Akceptuję ofertę w zakresie podstawowym</b> — 40 000 zł netto</span></label>
+      <label class="chk"><input type="checkbox" id="c_en"><span class="t">Interesuje mnie <b>wersja angielska</b> (+3 500 zł)</span></label>
+      <label class="chk"><input type="checkbox" id="c_spa"><span class="t">Interesują mnie <b>sekcje dodatkowe</b> — konferencje, wydarzenia, SPA (osobna wycena)</span></label>
+      <label class="chk"><input type="checkbox" id="c_rozmowa"><span class="t">Chcę najpierw <b>umówić rozmowę</b></span></label>
+    </div>
+    <div class="actions">
+      <button class="btn btn-primary" id="send">Wyślij odpowiedź</button>
+      <button class="btn-text" id="copy">albo skopiuj do schowka</button>
+    </div>
+    <div class="saved" id="saved"></div>
+    <div class="sent-ok" id="sentok">
+      <div class="ico">✓</div>
+      <h3>Odpowiedź wysłana</h3>
+      <p>Dziękujemy — Twoja odpowiedź trafiła do nas. Odezwiemy się wkrótce.</p>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="b">heksagraf</div>
+    <div class="c">Bartłomiej Ćwikałowski · bartek@heksagraf.com · NIP 587 158 41 88</div>
+  </div>
+</footer>
+
+<script>
+  const PASSWORD = "harmonia2026"; // <-- ustaw własne hasło dla klienta
+  const gateInput=document.getElementById("gate-input");
+  const gateErr=document.getElementById("gate-err");
+  function unlock(){
+    if(gateInput.value===PASSWORD){document.body.classList.remove("locked");sessionStorage.setItem("harmonia-unlocked","1");}
+    else{gateErr.textContent="Nieprawidłowe hasło.";gateInput.value="";gateInput.focus();}
+  }
+  if(sessionStorage.getItem("harmonia-unlocked")==="1")document.body.classList.remove("locked");
+  document.getElementById("gate-btn").addEventListener("click",unlock);
+  gateInput.addEventListener("keydown",e=>{if(e.key==="Enter")unlock();});
+
+  const RECIPIENT = "bartek@heksagraf.com"; // adres informacyjny (kopia dla klienta)
+  const FORM_ENDPOINT = "https://formsubmit.co/ajax/75a98d50aebf728e3b5e4d532f02bee0"; // alias FormSubmit → bcwikalowski@gmail.com (adres ukryty)
+  const KEY = "harmonia-oferta-v1";
+  const QUESTIONS=[["q1","Domena i hosting"],["q2","Hotres"],["q3","Treści i zdjęcia"],["q4","Zakres startowy"],["q5","Języki"],["q6","Termin"]];
+  const fields = ["imie","email","wiadomosc","q1","q2","q3","q4","q5","q6","c_akcept","c_en","c_spa","c_rozmowa"];
+  const saved = document.getElementById("saved");
+  const el=id=>document.getElementById(id);
+  const val=id=>{const e=el(id);return e.type==="checkbox"?e.checked:e.value;};
+  function save(){const d={};fields.forEach(f=>d[f]=val(f));localStorage.setItem(KEY,JSON.stringify(d));saved.textContent="Zapisano · "+new Date().toLocaleTimeString("pl-PL",{hour:"2-digit",minute:"2-digit"});}
+  function restore(){const raw=localStorage.getItem(KEY);if(!raw)return;try{const d=JSON.parse(raw);fields.forEach(f=>{if(d[f]===undefined)return;const e=el(f);if(e.type==="checkbox")e.checked=d[f];else e.value=d[f];});}catch(e){}}
+  function summary(){
+    const L=["ODPOWIEDŹ NA OFERTĘ — Harmonia Resort",""];
+    if(val("imie"))L.push("Od: "+val("imie"));
+    if(val("email"))L.push("E-mail: "+val("email"));
+    L.push("");
+    const o=[];
+    if(val("c_akcept"))o.push("✔ Akceptuję ofertę w zakresie podstawowym (40 000 zł netto)");
+    if(val("c_en"))o.push("✔ Wersja angielska (+3 500 zł)");
+    if(val("c_spa"))o.push("✔ Sekcje dodatkowe — konferencje, wydarzenia, SPA (osobna wycena)");
+    if(val("c_rozmowa"))o.push("✔ Chcę umówić rozmowę");
+    if(o.length){L.push("Wybór:");o.forEach(x=>L.push(x));L.push("");}
+    const qa=QUESTIONS.filter(([id])=>val(id)).map(([id,q])=>"• "+q+": "+val(id));
+    if(qa.length){L.push("Odpowiedzi na pytania:");qa.forEach(x=>L.push(x));L.push("");}
+    if(val("wiadomosc")){L.push("Wiadomość:");L.push(val("wiadomosc"));}
+    return L.join("\n");
+  }
+  fields.forEach(f=>el(f).addEventListener("input",save));
+  restore();
+  el("copy").addEventListener("click",async()=>{try{await navigator.clipboard.writeText(summary());saved.textContent="Skopiowano do schowka ✓";}catch(e){saved.textContent="Nie udało się skopiować — zaznacz tekst ręcznie.";}});
+  el("send").addEventListener("click",async()=>{
+    const btn=el("send");
+    btn.disabled=true;saved.textContent="Wysyłanie…";
+    const payload={
+      _subject:"Harmonia Resort — odpowiedź na ofertę",
+      _template:"table",
+      _captcha:"false",
+      "Imię / firma":val("imie"),
+      "E-mail":val("email"),
+      "Akceptacja oferty (40 000 zł)":val("c_akcept")?"TAK":"—",
+      "Wersja EN":val("c_en")?"TAK":"—",
+      "Sekcje dodatkowe":val("c_spa")?"TAK":"—",
+      "Chce rozmowę":val("c_rozmowa")?"TAK":"—",
+      "Domena i hosting":val("q1"),
+      "Hotres":val("q2"),
+      "Treści i zdjęcia":val("q3"),
+      "Zakres startowy":val("q4"),
+      "Języki":val("q5"),
+      "Termin":val("q6"),
+      "Wiadomość":val("wiadomosc")
+    };
+    try{
+      const r=await fetch(FORM_ENDPOINT,{method:"POST",headers:{"Content-Type":"application/json","Accept":"application/json"},body:JSON.stringify(payload)});
+      const d=await r.json();
+      if(d.success==="true"||d.success===true){
+        const sec=document.getElementById("odpowiedz");
+        sec.querySelectorAll("p.muted,.field,.checks,.actions,.saved").forEach(e=>e.style.display="none");
+        el("sentok").style.display="block";
+        el("sentok").scrollIntoView({behavior:"smooth",block:"center"});
+      }else{saved.textContent="Nie udało się wysłać: "+(d.message||"spróbuj ponownie.");btn.disabled=false;}
+    }catch(e){saved.textContent="Błąd sieci — spróbuj ponownie albo skopiuj odpowiedź.";btn.disabled=false;}
+  });
+</script>
+</body>
+</html>
